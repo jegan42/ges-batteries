@@ -1,0 +1,16 @@
+# Node
+node_modules/
+dist/
+
+# Laravel / PHP
+vendor/
+.env*
+database/database.sqlite
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
